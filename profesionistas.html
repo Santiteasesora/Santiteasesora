@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#E6F0EC">
 <title>Plan Personal de Retiro (PPR) · Método 2 Cuentas | Santi te asesora · Seguros Monterrey NYL</title>
-<meta name="description" content="Plan Personal de Retiro (PPR) con el Método de 2 Cuentas en Seguros Monterrey NYL. Asegura tu tranquilidad hoy sin encerrar tu dinero hasta los 65 años: el SAT te devuelve hasta $35 de cada $100 que ahorras.">
+<meta name="description" content="Plan Personal de Retiro (PPR) con el Método de 2 Cuentas en Seguros Monterrey NYL. Recupera ISR cada abril (ejemplo real: +$6,408/año con $2,500/mes) sin encerrar todo tu dinero hasta los 65 años.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Santi te asesora">
+<meta property="og:title" content="Plan Personal de Retiro (PPR) · Método 2 Cuentas | Santi te asesora">
+<meta property="og:description" content="Asegura tu tranquilidad hoy sin encerrar tu dinero hasta los 65 años. Calcula tu devolución del SAT 2026.">
+<meta property="og:url" content="https://www.santiteasesora.com/profesionistas.html">
+<meta property="og:image" content="https://www.santiteasesora.com/santi-angel-ventana.jpg">
 <link rel="icon" type="image/png" href="https://www.santiteasesora.com/logo-santi.png">
 <link rel="preconnect" href="https://calendar.google.com">
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18490645254"></script>
@@ -24,7 +31,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;1,6..72,400;1,6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--emerald:#145C52;--gold:#D9A441;--ivory:#FFF5E3;--charcoal:#292C2B;--sage:#A8C4B5;--sage-soft:#E6F0EC;--bg:#FBF7F0;--surface:#FFFFFF;--muted:#555B59;--line:#E4DDD0;--r-2xl:24px;--r-xl:20px;--r-lg:16px;--r-md:12px;--font-sans:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;--font-serif:"Newsreader",Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -36,29 +43,31 @@ button,select{cursor:pointer}
 a{color:var(--emerald);text-decoration:none}
 .hidden{display:none!important}
 .num{font-variant-numeric:tabular-nums}
+.serif-it{font-family:var(--font-serif);font-style:italic;font-weight:400}
 .container{max-width:1120px;margin:0 auto;padding:0 14px}
 
-/* TOPBAR COMPACTA (LOGO EN 1 SOLA LÍNEA SIEMPRE) */
+.fiscal-ribbon{background:var(--emerald);color:var(--ivory);text-align:center;font-size:11.5px;font-weight:700;padding:6px 12px;border-bottom:1.5px solid var(--gold)}
+.fiscal-ribbon strong{color:var(--gold)}
+
 .topbar{background:rgba(251,247,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
 .topbar-in{max-width:1120px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;color:var(--charcoal);white-space:nowrap;flex-shrink:0}
-.brand span b{color:var(--emerald);font-family:var(--font-serif);font-weight:600}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;color:var(--charcoal);white-space:nowrap;flex-shrink:0;letter-spacing:-.01em}
+.brand span em{color:var(--emerald);font-family:var(--font-serif);font-style:italic;font-weight:500;font-size:1.08em}
 .brand img{width:26px;height:26px;border-radius:6px;object-fit:contain}
 .nav-links{display:none;align-items:center;gap:20px;font-size:13px;font-weight:700;color:var(--charcoal)}
 .nav-links a{color:var(--charcoal)}
 @media(min-width:860px){.nav-links{display:flex}}
 .btn-top{background:var(--gold);color:var(--charcoal);border:none;border-radius:999px;padding:7px 13px;font-size:12px;font-weight:800;white-space:nowrap;box-shadow:0 3px 10px rgba(217,164,65,.3)}
 
-/* HERO VISUAL-FIRST CON EMOCIÓN DE LIBERTAD Y PROTECCIÓN + LÓGICA DEL SAT */
 .hero-warm{background:linear-gradient(180deg,var(--sage-soft) 0%,var(--bg) 100%);padding:12px 0 28px;border-bottom:1px solid var(--line)}
 .hero-card{max-width:1120px;margin:0 auto;background:var(--ivory);border:2.5px solid #fff;border-radius:var(--r-2xl);overflow:hidden;box-shadow:0 16px 38px -14px rgba(20,92,82,.15);display:grid}
 @media(min-width:900px){.hero-card{grid-template-columns:1.05fr .95fr;align-items:stretch}}
 
-.hero-media{position:relative;height:clamp(195px,29vh,275px);background:var(--sage);order:1}
-@media(min-width:900px){.hero-media{height:auto;min-height:410px;order:2}}
-.hero-media img.main-photo{width:100%;height:100%;object-fit:cover;object-position:center 22%}
-.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(255,245,227,.92) 92%,var(--ivory) 100%);pointer-events:none}
-@media(min-width:900px){.hero-media::after{background:linear-gradient(270deg,transparent 65%,var(--ivory) 100%)}}
+.hero-media{position:relative;height:clamp(215px,31vh,290px);background:var(--sage);order:1}
+@media(min-width:900px){.hero-media{height:auto;min-height:415px;order:2}}
+.hero-media img.main-photo{width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(255,245,227,.92) 93%,var(--ivory) 100%);pointer-events:none}
+@media(min-width:900px){.hero-media::after{background:linear-gradient(270deg,transparent 68%,var(--ivory) 100%)}}
 
 .hv-overlay-top{position:absolute;top:10px;left:10px;right:10px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
 .santi-badge{background:rgba(255,255,255,.95);color:var(--charcoal);border:1px solid var(--sage);border-radius:999px;padding:3px 10px 3px 4px;display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.1)}
@@ -69,8 +78,8 @@ a{color:var(--emerald);text-decoration:none}
 @media(min-width:900px){.hero-copy{padding:32px 34px;margin-top:0;order:1}}
 .h-kicker{font-size:10.5px;font-weight:800;color:var(--emerald);letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px;display:block}
 .h-kicker a{text-decoration:underline;text-decoration-color:var(--gold)}
-.hero-copy h1{font-family:var(--font-serif);font-size:clamp(24px,5.4vw,37px);line-height:1.1;font-weight:600;color:var(--charcoal);letter-spacing:-.015em}
-.hero-copy h1 em{color:var(--emerald);font-style:italic}
+.hero-copy h1{font-family:var(--font-sans);font-size:clamp(24px,5.2vw,34px);line-height:1.12;font-weight:800;color:var(--charcoal);letter-spacing:-.025em}
+.hero-copy h1 em{font-family:var(--font-serif);font-style:italic;font-weight:500;color:var(--emerald);font-size:1.08em}
 .hero-sub{font-size:14px;color:var(--muted);margin-top:9px;line-height:1.46}
 .hero-sub strong{color:var(--charcoal)}
 
@@ -83,41 +92,37 @@ a{color:var(--emerald);text-decoration:none}
 .btn-gold-lg{background:var(--gold);color:var(--charcoal);border:none;border-radius:12px;padding:13px 20px;font-size:14.5px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 20px -6px rgba(217,164,65,.55)}
 .btn-outline-lg{background:#fff;color:var(--emerald);border:1.5px solid var(--sage);border-radius:12px;padding:11px 16px;font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
 
-/* CINTA COMPACTA DE 4 DATOS */
 .strip-4{background:#fff;border-bottom:1px solid var(--line)}
 .strip-4-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr)}
 @media(min-width:780px){.strip-4-grid{grid-template-columns:repeat(4,1fr)}}
 .s4-item{padding:13px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .s4-item:last-child{border-right:none}
-.s4-item b{display:block;font-family:var(--font-serif);font-size:clamp(20px,2.6vw,25px);color:var(--emerald);font-weight:600;line-height:1.05}
+.s4-item b{display:block;font-family:var(--font-sans);font-size:clamp(19px,2.4vw,23px);color:var(--emerald);font-weight:800;line-height:1.1;letter-spacing:-.02em}
 .s4-item span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.3}
 
-/* SECCIONES + PUENTES CONDUCTORES */
 .sec{padding:42px 0;scroll-margin-top:52px}
 .sec-ivory{background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .sec-white{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .kicker{display:inline-block;background:var(--sage-soft);color:var(--emerald);padding:3px 10px;border-radius:999px;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
-.sec-h2{font-family:var(--font-serif);font-size:clamp(24px,3.5vw,34px);color:var(--charcoal);font-weight:600;line-height:1.15;margin-top:6px}
-.sec-sub{font-size:14.5px;color:var(--muted);margin-top:6px;max-width:62ch}
+.sec-h2{font-family:var(--font-sans);font-size:clamp(22px,3.2vw,31px);color:var(--charcoal);font-weight:800;line-height:1.18;letter-spacing:-.02em;margin-top:6px}
+.sec-h2 em{font-family:var(--font-serif);font-style:italic;font-weight:500;color:var(--emerald)}
 
 .guide-bridge{margin-top:20px;background:#fff;border:1.5px solid var(--gold);border-radius:14px;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 8px 20px -12px rgba(20,92,82,.12)}
 .guide-bridge span{font-size:13px;font-weight:700;color:var(--charcoal)}
 .guide-bridge span strong{color:var(--emerald)}
 .guide-bridge button{background:var(--emerald);color:#fff;border:none;border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:800}
 
-/* TARJETAS GEMELAS CUENTA A Y B */
 .accounts-grid{display:grid;gap:16px;margin-top:20px}
 @media(min-width:860px){.accounts-grid{grid-template-columns:1fr 1fr}}
 .acc-card{background:#fff;border-radius:var(--r-xl);padding:20px 18px;border:1.5px solid var(--sage);border-top:5px solid var(--emerald);box-shadow:0 10px 24px -14px rgba(20,92,82,.1)}
 .acc-card.acc-b{border-top-color:var(--gold)}
-.acc-tag{font-size:11px;font-weight:800;color:var(--emerald);letter-spacing:.05em;text-transform:uppercase}
-.acc-card.acc-b .acc-tag{color:#9E6F16}
-.acc-card h3{font-family:var(--font-serif);font-size:22px;color:var(--charcoal);margin-top:4px;font-weight:600}
+.acc-tag{font-size:11px;font-weight:800;color:var(--emerald);letter-spacing:.04em;text-transform:uppercase}
+.acc-card.acc-b .acc-tag{color:var(--charcoal);background:var(--ivory);padding:2px 8px;border-radius:6px;display:inline-block}
+.acc-card h3{font-family:var(--font-sans);font-size:19px;color:var(--charcoal);margin-top:6px;font-weight:800;letter-spacing:-.015em}
 .acc-list{list-style:none;margin-top:12px;display:grid;gap:8px;font-size:13px;color:var(--charcoal)}
 .acc-list li{padding-top:8px;border-top:1px solid var(--line);display:flex;gap:7px;align-items:flex-start}
 .acc-list li::before{content:"●";color:var(--gold);font-size:10px;margin-top:3px}
 
-/* SIMULADOR PERFECTAMENTE BALANCEADO SIN HUECO BLANCO */
 .sim-workbench{margin-top:20px;background:#fff;border:2px solid var(--sage);border-radius:var(--r-2xl);overflow:hidden;box-shadow:0 20px 44px -16px rgba(20,92,82,.16);display:grid}
 @media(min-width:920px){.sim-workbench{grid-template-columns:1fr 1.05fr;align-items:stretch}}
 .sim-left{padding:18px 16px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;background:#fff}
@@ -128,7 +133,7 @@ a{color:var(--emerald);text-decoration:none}
 .slider-card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px}
 .sc-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:2px}
 .sc-top label{font-size:13.5px;font-weight:800;color:var(--charcoal)}
-.sc-val{font-family:var(--font-serif);font-size:25px;font-weight:600;color:var(--emerald)}
+.sc-val{font-family:var(--font-sans);font-size:23px;font-weight:800;color:var(--emerald);letter-spacing:-.02em}
 input[type="range"].relax-range{-webkit-appearance:none;appearance:none;width:100%;height:6px;background:#E2DBD0;border-radius:999px;outline:none;margin:9px 0 6px}
 input[type="range"].relax-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--emerald);border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.28);cursor:pointer}
 input[type="range"].relax-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--emerald);border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.28);cursor:pointer}
@@ -143,7 +148,6 @@ input[type="range"].relax-range::-moz-range-thumb{width:22px;height:22px;border-
 .smk-btn{border:none;background:transparent;padding:4px 10px;border-radius:6px;font-size:11.5px;font-weight:700;color:var(--muted)}
 .smk-btn.active{background:var(--emerald);color:#fff;font-weight:800}
 
-/* TARJETA EMOCIONAL DE PROTECCIÓN Y LIBERTAD (RELLENA EL ESPACIO IZQUIERDO CON ALMA) */
 .emo-shield-card{background:var(--ivory);border:1.5px solid var(--sage);border-radius:14px;overflow:hidden;display:grid}
 @media(min-width:520px){.emo-shield-card{grid-template-columns:130px 1fr}}
 .emo-shield-img{height:120px;background:var(--sage)}
@@ -151,14 +155,14 @@ input[type="range"].relax-range::-moz-range-thumb{width:22px;height:22px;border-
 .emo-shield-img img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
 .emo-shield-body{padding:12px 14px;display:grid;gap:6px;align-content:center}
 .emo-kicker{font-size:10px;font-weight:800;color:var(--emerald);text-transform:uppercase;letter-spacing:.04em}
-.emo-shield-body h4{font-family:var(--font-serif);font-size:17px;color:var(--charcoal);font-weight:600;line-height:1.2}
+.emo-shield-body h4{font-family:var(--font-sans);font-size:15px;color:var(--charcoal);font-weight:800;line-height:1.25}
 .emo-points{list-style:none;display:grid;gap:4px;font-size:11.5px;color:var(--muted);line-height:1.35}
 .emo-points li strong{color:var(--charcoal)}
 
 .left-next-nudge{background:var(--sage-soft);border:1.5px dashed var(--emerald);border-radius:11px;padding:10px 12px;font-size:12.5px;color:var(--emerald);font-weight:800;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
 
 .board-top small{font-size:11.5px;color:var(--sage);font-weight:700;display:block}
-.board-big{font-family:var(--font-serif);font-size:clamp(32px,5.4vw,44px);color:var(--gold);font-weight:600;line-height:1.05;margin-top:2px}
+.board-big{font-family:var(--font-sans);font-size:clamp(30px,5vw,40px);color:var(--gold);font-weight:800;line-height:1.08;letter-spacing:-.025em;margin-top:2px}
 .board-sub{font-size:12.5px;color:var(--ivory);margin-top:3px;opacity:.94}
 
 .ledger-table{margin-top:12px;border-top:1px solid rgba(255,245,227,.18);display:grid}
@@ -168,7 +172,6 @@ input[type="range"].relax-range::-moz-range-thumb{width:22px;height:22px;border-
 .lt-row.hi strong{color:var(--gold);font-size:13.5px}
 .unlock-pill-btn{background:rgba(41,44,43,.55);border:1.5px dashed var(--gold);color:var(--gold);border-radius:8px;padding:3px 9px;font-size:11px;font-weight:800}
 
-/* CAJA ANTI-ABANDONO DE ÚLTIMO SEGUNDO */
 .unlock-card{background:var(--ivory);color:var(--charcoal);border:2.5px solid var(--gold);border-radius:14px;padding:14px;margin-top:4px;transition:box-shadow .25s}
 .unlock-card.glow{box-shadow:0 0 0 4px rgba(217,164,65,.5)}
 .uc-step-badge{display:inline-block;background:var(--emerald);color:#fff;font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;text-transform:uppercase;margin-bottom:4px}
@@ -197,10 +200,9 @@ input[type="range"].relax-range::-moz-range-thumb{width:22px;height:22px;border-
 .slot-b{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 7px;font-size:11px;font-weight:700;text-align:left;color:var(--charcoal)}
 .slot-b.active{background:var(--sage-soft);border:2px solid var(--emerald);color:var(--emerald);font-weight:800}
 .agenda-note{background:var(--sage-soft);border-radius:8px;padding:8px 10px;font-size:11px;display:grid;gap:2px}
-.btn-wa-go{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;background:#16A34A;color:#fff;border-radius:9px;font-size:13px;font-weight:800;padding:8px 10px;text-align:center}
+.btn-wa-go{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;background:var(--emerald);color:#fff;border:1.5px solid var(--gold);border-radius:9px;font-size:13px;font-weight:800;padding:8px 10px;text-align:center}
 .btn-cal-go{display:flex;align-items:center;justify-content:center;width:100%;min-height:38px;background:#fff;color:var(--charcoal);border:1.5px solid var(--gold);border-radius:9px;font-size:11.5px;font-weight:800}
 
-/* COMPARATIVA KRUG SIN SCROLL HORIZONTAL */
 .comp-cards-grid{display:grid;gap:12px;margin-top:20px}
 @media(min-width:860px){.comp-cards-grid{grid-template-columns:repeat(3,1fr)}}
 .comp-col{background:#fff;border:1.5px solid var(--line);border-radius:var(--r-lg);padding:18px;display:grid;gap:10px;align-content:start}
@@ -215,7 +217,6 @@ input[type="range"].relax-range::-moz-range-thumb{width:22px;height:22px;border-
 .comp-col.win .comp-item{color:var(--charcoal)}
 .comp-col.win .comp-item strong{color:var(--emerald)}
 
-/* PRUEBA SOCIAL + FAQ */
 .checks-grid{display:grid;gap:12px;margin-top:20px}
 @media(min-width:740px){.checks-grid{grid-template-columns:repeat(3,1fr)}}
 .check-card{background:var(--ivory);border:1.5px solid var(--sage);border-radius:var(--r-lg);overflow:hidden}
@@ -265,11 +266,15 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
 </head>
 <body>
 
+<div class="fiscal-ribbon">
+  📅 <strong>Cierre Fiscal 2026:</strong> Últimos días de diciembre para iniciar tu plan y deducir en tu declaración de abril 2027 (tope 5 UMAs: $213,973 MXN).
+</div>
+
 <header class="topbar">
   <div class="topbar-in">
     <a href="#inicio" class="brand">
       <img src="https://www.santiteasesora.com/logo-santi.png" alt="Santi te asesora" onerror="this.onerror=null;this.src='logo-santi.png';">
-      <span>Santi <b>Te Asesora</b></span>
+      <span>Santi <em>te asesora</em></span>
     </a>
     <nav class="nav-links">
       <a href="#el-metodo">Las 2 Cuentas</a>
@@ -282,15 +287,15 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
   </div>
 </header>
 
-<!-- 1. HERO VISUAL-FIRST: EMOCIÓN DE LIBERTAD Y PROTECCIÓN + JUSTIFICACIÓN DEL SAT -->
+<!-- 1. HERO VISUAL-FIRST: IDENTIDAD 100% FIEL (PLUS JAKARTA SANS + NEWSREADER CURSIVA) -->
 <section class="hero-warm" id="inicio">
   <div class="container">
     <div class="hero-card">
       <div class="hero-media">
-        <img src="https://www.santiteasesora.com/trabajoprofesionistas.jpg" class="main-photo" fetchpriority="high" alt="Plan Personal de Retiro (PPR) en México" onerror="this.onerror=null;this.src='trabajoprofesionistas.jpg';">
+        <img src="https://www.santiteasesora.com/santi-angel-ventana.jpg" class="main-photo" fetchpriority="high" alt="Martín Santiago en Paseo de la Reforma · Plan Personal de Retiro (PPR)" onerror="this.onerror=null;this.src='trabajoprofesionistas.jpg';">
         <div class="hv-overlay-top">
           <div class="santi-badge">
-            <img src="https://www.santiteasesora.com/santi-perfil.jpg" alt="Martín Santiago" onerror="this.onerror=null;this.src='santi-perfil.jpg';">
+            <img src="https://www.santiteasesora.com/santi-azul-sonriendo.jpg" alt="Martín Santiago" onerror="this.onerror=null;this.src='santi-perfil.jpg';">
             <span>Santi te asesora · CNSF C412676</span>
           </div>
           <button type="button" class="vid-pill" data-open-modal="videoModal">▶ Conóceme (0:26s)</button>
@@ -301,7 +306,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
         <span class="h-kicker">SEGUROS MONTERREY NYL · <a href="#cedulaModal" data-open-modal="cedulaModal">CÉDULA OFICIAL C412676</a></span>
         <h1>Plan Personal de Retiro (PPR): asegura la tranquilidad de tu futuro hoy, <em>sin encerrar tu dinero hasta los 65.</em></h1>
         <p class="hero-sub">
-          Con el <strong>Método de 2 Cuentas</strong> construyes libertad desde los 60 años, quedas protegido si un día no puedes trabajar y haces que el <strong>SAT te devuelva hasta $35 de cada $100</strong> que inviertes.
+          Con el <strong>Método de 2 Cuentas</strong> construyes libertad desde los 60 años, quedas protegido si un día no puedes trabajar y recuperas <strong>entre el 21% y el 35% de ISR cada abril</strong> según tu ingreso (ejemplo real: <strong>+$6,408/año con $2,500/mes</strong>).
         </p>
         <div class="hero-pills">
           <span class="h-pill">🛡️ <b>Se paga solo</b> si te incapacitas</span>
@@ -317,7 +322,6 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
   </div>
 </section>
 
-<!-- CINTA DE 4 MÉTRICAS CORTAS -->
 <div class="strip-4">
   <div class="strip-4-grid">
     <div class="s4-item"><b class="num">$1,500/mes</b><span>Para empezar (22–32 años).</span></div>
@@ -327,11 +331,11 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
   </div>
 </div>
 
-<!-- 2. LAS 2 CUENTAS + PUENTE CONDUCTOR -->
+<!-- 2. LAS 2 CUENTAS -->
 <section class="sec sec-ivory" id="el-metodo">
   <div class="container">
     <span class="kicker">PASO 1 DE 2 · EL MECANISMO QUE TE DA PAZ Y LIBERTAD</span>
-    <h2 class="sec-h2">Dos cuentas para que tu futuro esté blindado y tu dinero nunca quede atrapado</h2>
+    <h2 class="sec-h2">Dos cuentas para que tu futuro esté blindado y tu dinero <em>nunca quede atrapado</em></h2>
 
     <div class="accounts-grid">
       <div class="acc-card">
@@ -348,9 +352,9 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
         <span class="acc-tag">CUENTA B · TU FONDO DE LIBERTAD ANTES DE LOS 65</span>
         <h3>La que no encierra tu vida ni tus proyectos</h3>
         <ul class="acc-list">
-          <li><span><strong>Disponible en 3 a 5 años:</strong> úsala para un negocio, inmueble o imprevisto sin el castigo del 20% del SAT.</span></li>
+          <li><span><strong>Disponible en 3 a 5 años:</strong> úsala para un negocio, inmueble o imprevisto sin la penalización fiscal del SAT.</span></li>
           <li><span><strong>Retírate joven a los 60 años con 0% de impuestos:</strong> al llegar a los 60 (Art. 93) recibes todo tu capital y rendimientos libres de ISR.</span></li>
-          <li><span><strong>Libertad total de elección:</strong> tú decides cuándo disfrutar el fruto de tu trabajo.</span></li>
+          <li><span><strong>Libertad total de elección:</strong> ideal también si tributas en RESICO (donde el Art. 151 no deduce, pero el Art. 93 sí exenta).</span></li>
         </ul>
       </div>
     </div>
@@ -362,11 +366,11 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
   </div>
 </section>
 
-<!-- 3. SIMULADOR PERFECTAMENTE BALANCEADO (SIN HUECO BLANCO + TARJETA EMOCIONAL DE PROTECCIÓN) -->
+<!-- 3. SIMULADOR BALANCEADO (SIN DATOS SENSIBLES + CANDADO DE REVELACIÓN) -->
 <section class="sec" id="calculadora">
   <div class="container">
-    <span class="kicker">PASO 2 DE 2 · SIMULADOR RÁPIDO 2026 (SIN DATOS SENSIBLES)</span>
-    <h2 class="sec-h2">Elige tu edad y tu inversión mensual</h2>
+    <span class="kicker">PASO 2 DE 2 · SIMULADOR RÁPIDO 2026 (SIN PEDIR TU SUELDO)</span>
+    <h2 class="sec-h2">Elige tu edad y tu <em>inversión mensual</em></h2>
 
     <div class="sim-workbench">
       <div class="sim-left">
@@ -404,7 +408,6 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
           </div>
         </div>
 
-        <!-- TARJETA EMOCIONAL QUE LLENA EL ESPACIO BLANCO CON PROTECCIÓN Y ASPIRACIÓN -->
         <div class="emo-shield-card">
           <div class="emo-shield-img">
             <img src="https://www.santiteasesora.com/retiroprospero.png" loading="lazy" alt="Libertad y retiro protegido" onerror="this.onerror=null;this.src='retiroprospero.png';">
@@ -450,7 +453,6 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
           </div>
         </div>
 
-        <!-- CAJA DE DESBLOQUEO ANTI-FRICCIÓN CON AVISO DE PRIVACIDAD VISIBLE -->
         <form id="leadForm" class="unlock-card" novalidate>
           <span class="uc-step-badge">ÚLTIMO PASO · REVELACIÓN EN PANTALLA</span>
           <div class="uc-title" id="dynamicFormHook">Ya calculamos tu devolución de <span class="num">+$6,408 MXN</span>. Ahora destapa aquí arriba cuánto suman tus 2 Cuentas:</div>
@@ -476,7 +478,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
         </form>
 
         <div class="sched-box" id="schedPanelBox">
-          <div style="font-size:12.5px;font-weight:800;color:var(--emerald)" id="schedGreeting">¡Listo! Ya se destapó tu resultado arriba. Elige día y hora si quieres recibir tu tabla oficial SMNYL:</div>
+          <div style="font-size:12.5px;font-weight:800;color:var(--emerald)" id="schedGreeting">¡Listo! Ya se destapó tu resultado arriba. Elige día y hora si quieres recibir tu proyección oficial SMNYL:</div>
           <div class="day-grid" id="dayPillsContainer"></div>
           <div class="slot-grid" id="slotButtons">
             <button type="button" class="slot-b active" data-slot="Mañana (09:00 a 12:00)">☀️ 09:00 – 12:00</button>
@@ -488,7 +490,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
             <strong>Sesión opcional de 15 min por Meet (sin compromiso):</strong>
             <span>Min 0–5: Tu esquema ideal (Art. 151 o 93) · Min 5–12: Cuenta A y B · Min 12–15: Dudas.</span>
           </div>
-          <a href="#" id="waDirectBtn" target="_blank" rel="noopener" class="btn-wa-go">💬 Enviarme mi tabla oficial SMNYL a mi WhatsApp →</a>
+          <a href="#" id="waDirectBtn" target="_blank" rel="noopener" class="btn-wa-go">💬 Enviarme mi proyección oficial SMNYL a mi WhatsApp →</a>
           <button type="button" id="calDirectBtn" class="btn-cal-go">📅 O elegir hora exacta en Google Calendar →</button>
         </div>
       </div>
@@ -496,11 +498,11 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
   </div>
 </section>
 
-<!-- 4. COMPARATIVA SIN SCROLL HORIZONTAL + PUENTE CONDUCTOR -->
+<!-- 4. COMPARATIVA 3 TARJETAS -->
 <section class="sec sec-white" id="comparativa">
   <div class="container">
     <span class="kicker">03 · COMPARATIVA RÁPIDA</span>
-    <h2 class="sec-h2">Las tres opciones, lado a lado</h2>
+    <h2 class="sec-h2">Las tres opciones, <em>lado a lado</em></h2>
 
     <div class="comp-cards-grid">
       <div class="comp-col">
@@ -513,7 +515,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
       <div class="comp-col">
         <div class="comp-head"><h3>PPR Tradicional</h3><span class="comp-badge">Congelado a los 65</span></div>
         <div class="comp-item"><strong>¿Deduces impuestos?</strong>Sí (<span class="num" id="tblDecoyRef">+$6,408/año</span>).</div>
-        <div class="comp-item"><strong>¿Liquidez?</strong>100% encerrado hasta los 65 años (multa 20%).</div>
+        <div class="comp-item"><strong>¿Liquidez?</strong>100% encerrado hasta los 65 años (retención 20% + tasa ISR).</div>
         <div class="comp-item"><strong>¿Si te incapacitas?</strong>En fondos bursátiles tu plan se detiene.</div>
       </div>
 
@@ -536,7 +538,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
 <section class="sec" id="casos">
   <div class="container">
     <span class="kicker">04 · EVIDENCIA REAL EN MÉXICO</span>
-    <h2 class="sec-h2">Cheques entregados y clientes verificados</h2>
+    <h2 class="sec-h2">Cheques entregados y <em>clientes verificados</em></h2>
 
     <div class="checks-grid">
       <div class="check-card">
@@ -568,15 +570,15 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
           <p style="font-size:12.5px;color:var(--ivory);margin-top:4px">Asesoría directa (Cédula CNSF C412676) con Seguros Monterrey NYL.</p>
         </div>
         <div class="mass-photos">
-          <img src="https://www.santiteasesora.com/capacitacionMASS.png" loading="lazy" alt="Capacitación MASS" onerror="this.onerror=null;this.src='capacitacionMASS.png';">
-          <img src="https://www.santiteasesora.com/equipoMASS.png" loading="lazy" alt="Equipo MASS" onerror="this.onerror=null;this.src='equipoMASS.png';">
+          <img src="https://www.santiteasesora.com/santi-reconocimiento.jpg" style="object-position:center 32%" loading="lazy" alt="Martín Santiago reconocimiento oficial" onerror="this.onerror=null;this.src='capacitacionMASS.png';">
+          <img src="https://www.santiteasesora.com/santi-edificio-smnyl.jpg" style="object-position:center 42%" loading="lazy" alt="Sede Seguros Monterrey Reforma" onerror="this.onerror=null;this.src='equipoMASS.png';">
         </div>
       </div>
     </div>
 
     <div class="faq-list" id="preguntas">
       <details class="faq-item" open><summary>¿Qué opciones tengo a partir de $2,500 al mes?</summary><div class="faq-ans">Con $2,500/mes o más podemos estructurar tanto tu Plan Personal de Retiro deducible (Imagina Ser Art. 151) como planes dotales y patrimoniales libres de impuestos (Objetivo Vida Art. 93) en UDIs o Dólares.</div></details>
-      <details class="faq-item"><summary>¿Me sirve si estoy en Sueldos, Honorarios o RESICO?</summary><div class="faq-ans">Sí. En Sueldos y Honorarios aprovechamos la devolución de abril (Art. 151) más la Cuenta B (Art. 93). En RESICO usamos al 100% el Art. 93 para crecer en UDIs/Dólares con retiro exento de ISR.</div></details>
+      <details class="faq-item"><summary>¿Me sirve si estoy en Sueldos, Honorarios o RESICO?</summary><div class="faq-ans">Sí. En Sueldos y Honorarios aprovechamos la devolución de abril (Art. 151) más la Cuenta B (Art. 93). En RESICO la devolución anual del Art. 151 es $0, por lo que usamos al 100% el Art. 93 para crecer en UDIs/Dólares con retiro exento de ISR a los 60 años.</div></details>
       <details class="faq-item"><summary>¿Qué pasa si dejo mi WhatsApp para destapar mis números?</summary><div class="faq-ans">Tus montos se abren inmediatamente en esta pantalla. No hacemos llamadas de telemarketing; únicamente queda disponible tu resumen por escrito en WhatsApp.</div></details>
     </div>
 
@@ -595,7 +597,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
       <a href="https://www.cnsf.gob.mx/" target="_blank" rel="noopener">Portal Oficial Gobierno CNSF ↗</a> ·
       <a href="#privacyModal" data-open-modal="privacyModal">Aviso de Privacidad</a>
     </div>
-    <p style="color:var(--sage)">*Cálculos informativos Art. 151, 152 y 93 LISR 2026 (tope 5 UMAs = $213,973.20 MXN).</p>
+    <p style="color:var(--sage)">*Cálculos informativos Art. 151, 152 y 93 LISR 2026 (tope 5 UMAs = $213,973.20 MXN). Rendimiento ilustrativo en UDIs sujeto a cotización oficial SMNYL.</p>
   </div>
 </footer>
 
@@ -606,7 +608,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
   </div>
 </div>
 
-<!-- MODALES -->
+<!-- MODALES (CON AVISO DE PRIVACIDAD COMPLETO Y SIN COMPRESIÓN) -->
 <div class="modal" id="videoModal"><div class="mbox v"><div class="vbox"><button type="button" data-close-modal style="position:absolute;top:10px;right:10px;z-index:2;background:#292C2B;color:#fff;border:1px solid #D9A441;border-radius:50%;width:36px;height:36px">×</button><iframe id="youtubePlayer" allow="autoplay; encrypted-media" allowfullscreen></iframe></div></div></div>
 <div class="modal" id="cedulaModal"><div class="mbox"><div class="d-head"><span>Cédula Oficial CNSF: C412676</span><button type="button" data-close-modal>×</button></div><div class="d-body"><p><strong>Lic. Enrique Martín Santiago González</strong> · Agente autorizado ante la CNSF (Cédula <strong>C412676</strong>).</p><p><a href="https://www.santiteasesora.com/cedula-cnsf-c412676.pdf" target="_blank" rel="noopener">📄 1. Ver documento oficial de Cédula CNSF (PDF) ↗</a></p><p><a href="https://www.cnsf.gob.mx/" target="_blank" rel="noopener">🏛️ 2. Verificar en el portal oficial de la CNSF ↗</a></p></div></div></div>
 <div class="modal" id="privacyModal"><div class="mbox"><div class="d-head"><span>Aviso de Privacidad Simplificado</span><button type="button" data-close-modal>×</button></div><div class="d-body"><p><strong>Responsable del tratamiento de datos:</strong> Lic. Enrique Martín Santiago González ("Santi te asesora"), Agente de Seguros autorizado por la Comisión Nacional de Seguros y Fianzas con Cédula Oficial <strong>C412676</strong>, con domicilio profesional en Paseo de la Reforma, CDMX (en alianza con MASS Asociados y Seguros Monterrey New York Life, S.A. de C.V.).</p><p><strong>Finalidad del uso de tus datos:</strong> Tu nombre y número de WhatsApp se utilizan exclusivamente para revelarte en pantalla tu cálculo estimado de deducción fiscal y ahorro patrimonial, y compartirte por mensaje tu proyección personalizada sin llamadas invasivas ni transferencia a terceros no autorizados.</p><p><strong>Derechos ARCO:</strong> Puedes solicitar el acceso, rectificación, cancelación u oposición de tus datos en cualquier momento enviando un mensaje directo al WhatsApp oficial +52 55 7120 8740.</p></div></div></div>
@@ -633,15 +635,40 @@ const ISR_TABLE = [
 
 const $ = id => document.getElementById(id);
 const money = n => '$' + Math.round(n).toLocaleString('es-MX');
+const lsGet = k => { try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } };
+const lsSet = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} };
 
 const state = {
-  submitted: false, draftSaved: false,
+  submitted: false, draftSaved: false, simTagged: false,
   exactAge: 32, ageRange: '25-32', isSmoker: false,
   monthlySaving: 2500, refund: 6408,
   pocket1Monthly: 1800, pocket2Monthly: 700, tenYearCapital: 464024, tenYearGain: 164024,
-  selectedDay: 'Mañana', selectedSlot: 'Mañana (09:00 a 12:00)', leadName: ''
+  selectedDay: 'Mañana', selectedSlot: 'Mañana (09:00 a 12:00)', leadName: '',
+  utm: { utm_source:'', utm_medium:'', utm_campaign:'', utm_term:'', utm_content:'' },
+  click: { gclid:'', gbraid:'', wbraid:'' }
 };
 let currentLeadId = null;
+
+function tagClarity(k, v){ if (typeof window.clarity === 'function'){ try { window.clarity('set', k, v); } catch(e){} } }
+
+function captureAttribution(){
+  const p = new URLSearchParams(location.search);
+  Object.keys(state.utm).forEach(k => {
+    const v = p.get(k) || lsGet('santi_' + k) || '';
+    state.utm[k] = v;
+    if (p.get(k)) lsSet('santi_' + k, v);
+  });
+  const saved = lsGet('santi_click') || {};
+  let changed = false;
+  ['gclid','gbraid','wbraid'].forEach(k => {
+    const v = p.get(k);
+    if (v){ saved[k] = v; saved.ts = Date.now(); changed = true; }
+  });
+  if (changed) lsSet('santi_click', saved);
+  if (saved.ts && Date.now() - saved.ts <= 90*24*3600*1000){
+    state.click = { gclid: saved.gclid || '', gbraid: saved.gbraid || '', wbraid: saved.wbraid || '' };
+  }
+}
 
 function isrAnual(base){
   if (base <= 0) return 0;
@@ -657,6 +684,7 @@ function paintSlider(s){
 }
 
 function focusUnlockForm(){
+  tagClarity('clic_candado', 'si');
   const f = $('leadForm');
   if (!f || state.submitted){ $('calculadora').scrollIntoView({ behavior: 'smooth' }); return; }
   f.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -665,14 +693,12 @@ function focusUnlockForm(){
   setTimeout(() => $('formNombre').focus(), 320);
 }
 
-function isQualifiedBySaving(){
-  return state.monthlySaving >= CONFIG.QUALIFIED_MIN_SAVING;
-}
+function isQualifiedBySaving(){ return state.monthlySaving >= CONFIG.QUALIFIED_MIN_SAVING; }
 
-function recalculate(){
+function recalculate(fromUser){
+  if (fromUser && !state.simTagged){ state.simTagged = true; tagClarity('interaccion_simulador', 'si'); }
   const age = state.exactAge;
   state.ageRange = age <= 32 ? '25-32' : (age <= 39 ? '33-39' : (age <= 46 ? '40-46' : '47-55'));
-
   paintSlider($('ageSlider'));
   paintSlider($('savingSlider'));
 
@@ -726,21 +752,42 @@ function recalculate(){
   $('tblWinRef').textContent = '+' + money(state.refund) + ' MXN/año';
 }
 
-function sendLeadToSheet(nombre, wa, origenTag){
+async function postLead(payload){
+  try {
+    await fetch(CONFIG.SCRIPT_URL, {
+      method: 'POST', mode: 'no-cors', keepalive: true,
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    });
+    return true;
+  } catch(e){ return false; }
+}
+
+async function sendLeadToSheet(nombre, wa, origenTag){
   const qualified = isQualifiedBySaving();
   if (!currentLeadId) currentLeadId = 'L' + Date.now().toString(36).toUpperCase();
-  fetch(CONFIG.SCRIPT_URL, {
-    method: 'POST', mode: 'no-cors', keepalive: true,
-    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-    body: JSON.stringify({
-      fecha: new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' }),
-      nombre: nombre || 'Usuario con 10 digitos', whatsapp: wa,
-      edad: `${state.exactAge} años (${state.ageRange} | ${state.isSmoker?'Fuma':'No fuma'})`,
-      regimen: 'Por definir en Meet (Art. 151 / Art. 93)', origen: origenTag,
-      calculo_estimado: `${qualified?'[CALIFICADO >=2500]':'[NO CALIFICADO <2500]'} Inversión elegida: ${money(state.monthlySaving)}/m | Devolución est: ${money(state.refund)}/año | Fondo 10a: ${money(state.tenYearCapital)}`,
-      id_lead: currentLeadId, calificado: qualified ? 'SI' : 'NO'
-    })
-  }).catch(() => {});
+  const clickId = state.click.gclid || state.click.wbraid || state.click.gbraid;
+  const payload = Object.assign({
+    fecha: new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' }),
+    nombre: nombre || 'Usuario con 10 digitos', whatsapp: wa,
+    edad: `${state.exactAge} años (${state.ageRange} | ${state.isSmoker?'Fuma':'No fuma'})`,
+    regimen: 'Por definir en Meet (Art. 151 / Art. 93)', origen: origenTag,
+    calculo_estimado: `${qualified?'[CALIFICADO >=2500]':'[NO CALIFICADO <2500]'} Inversión: ${money(state.monthlySaving)}/m | Devolución: ${money(state.refund)}/año | Fondo 10a: ${money(state.tenYearCapital)}${clickId?' | GCLID: '+clickId:''}`,
+    id_lead: currentLeadId, calificado: qualified ? 'SI' : 'NO'
+  }, state.utm, state.click);
+
+  const q = (lsGet('santi_pending_v2') || []).filter(x => x.id_lead !== payload.id_lead);
+  q.push(payload); lsSet('santi_pending_v2', q);
+  if (await postLead(payload)){
+    lsSet('santi_pending_v2', (lsGet('santi_pending_v2') || []).filter(x => x.id_lead !== payload.id_lead));
+  }
+}
+
+async function flushPending(){
+  const q = lsGet('santi_pending_v2') || [];
+  for (const p of q){
+    if (await postLead(p)) lsSet('santi_pending_v2', (lsGet('santi_pending_v2') || []).filter(x => x.id_lead !== p.id_lead));
+  }
 }
 
 function buildDayPills(){
@@ -749,7 +796,9 @@ function buildDayPills(){
   const out = [], d = new Date();
   while (out.length < 6){
     d.setDate(d.getDate() + 1);
-    if (d.getDay() !== 0) out.push(`${days[d.getDay()]} ${d.getDate()} ${months[d.getMonth()]}`);
+    const m = d.getMonth(), dt = d.getDate();
+    if (d.getDay() === 0 || (m === 11 && dt === 25) || (m === 0 && dt === 1)) continue;
+    out.push(`${days[d.getDay()]} ${dt} ${months[m]}`);
   }
   state.selectedDay = out[0];
   box.innerHTML = out.map((l, i) => `<button type="button" class="day-btn${i===0?' active':''}" data-day="${l}">${l}</button>`).join('');
@@ -762,36 +811,37 @@ function buildDayPills(){
 }
 
 function updateWaLink(){
-  const msg = `Hola, Santi, soy *${state.leadName}* (Folio *#${currentLeadId || 'SANTI'}*).\n\nAcabo de destapar mi cálculo en tu página:\n• *Edad:* ${state.exactAge} años (${state.isSmoker?'Fuma':'No fuma'})\n• *Inversión planeada:* ${money(state.monthlySaving)}/mes\n• *Devolución SAT est:* +${money(state.refund)}/año\n• *Patrimonio 10a:* ~${money(state.tenYearCapital)} MXN\n• *Día y hora:* ${state.selectedDay} · ${state.selectedSlot}\n\n¿Me compartes mi tabla oficial SMNYL?`;
+  const msg = `Hola, Santi, soy *${state.leadName}* (Folio *#${currentLeadId || 'SANTI'}*).\n\nAcabo de destapar mi cálculo en tu página:\n• *Edad:* ${state.exactAge} años (${state.isSmoker?'Fuma':'No fuma'})\n• *Inversión planeada:* ${money(state.monthlySaving)}/mes\n• *Devolución SAT est:* +${money(state.refund)}/año\n• *Patrimonio 10a:* ~${money(state.tenYearCapital)} MXN\n• *Día y hora:* ${state.selectedDay} · ${state.selectedSlot}\n\n¿Me compartes mi proyección oficial SMNYL?`;
   $('waDirectBtn').href = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  buildDayPills();
-  recalculate();
+function closeModals(){
+  document.querySelectorAll('.modal.open').forEach(m => m.classList.remove('open'));
+  $('youtubePlayer').removeAttribute('src');
+}
 
-  $('ageSlider').addEventListener('input', e => { state.exactAge = parseInt(e.target.value, 10); recalculate(); });
-  $('savingSlider').addEventListener('input', e => { state.monthlySaving = parseFloat(e.target.value); recalculate(); });
+document.addEventListener('DOMContentLoaded', () => {
+  captureAttribution();
+  buildDayPills();
+  recalculate(false);
+  flushPending();
+
+  $('ageSlider').addEventListener('input', e => { state.exactAge = parseInt(e.target.value, 10); recalculate(true); });
+  $('savingSlider').addEventListener('input', e => { state.monthlySaving = parseFloat(e.target.value); recalculate(true); });
 
   document.querySelectorAll('#quickAmounts .qa-btn').forEach(btn => btn.addEventListener('click', () => {
     const amt = parseFloat(btn.getAttribute('data-amt'));
-    state.monthlySaving = amt;
-    $('savingSlider').value = String(amt);
-    recalculate();
+    state.monthlySaving = amt; $('savingSlider').value = String(amt); recalculate(true);
   }));
 
   document.querySelectorAll('#smokerGroup .smk-btn').forEach(btn => btn.addEventListener('click', () => {
     document.querySelectorAll('#smokerGroup .smk-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    state.isSmoker = btn.getAttribute('data-smoke') === 'yes';
-    recalculate();
+    btn.classList.add('active'); state.isSmoker = btn.getAttribute('data-smoke') === 'yes'; recalculate(true);
   }));
 
   document.querySelectorAll('#slotButtons .slot-b').forEach(btn => btn.addEventListener('click', () => {
     document.querySelectorAll('#slotButtons .slot-b').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    state.selectedSlot = btn.getAttribute('data-slot');
-    updateWaLink();
+    btn.classList.add('active'); state.selectedSlot = btn.getAttribute('data-slot'); updateWaLink();
   }));
 
   $('leftNextNudge').addEventListener('click', focusUnlockForm);
@@ -807,7 +857,7 @@ document.addEventListener('DOMContentLoaded', () => {
       $('formError').style.display = 'none';
       if (!state.draftSaved && $('formNombre').value.trim().length >= 2){
         state.draftSaved = true;
-        sendLeadToSheet($('formNombre').value.trim(), d, 'AutoRespaldo 10 Digitos Emocional');
+        sendLeadToSheet($('formNombre').value.trim(), d, 'AutoRespaldo 10 Digitos Dic2026');
       }
     }
   });
@@ -824,20 +874,22 @@ document.addEventListener('DOMContentLoaded', () => {
     state.submitted = true;
     state.leadName = nombre;
     if (!currentLeadId) currentLeadId = 'L' + Date.now().toString(36).toUpperCase();
-    recalculate();
+    recalculate(false);
 
     $('leadForm').classList.add('hidden');
     $('schedPanelBox').classList.add('show');
-    $('schedGreeting').textContent = `¡Listo, ${nombre.split(' ')[0]}! Ya se destapó tu patrimonio de ~${money(state.tenYearCapital)} arriba. Elige día y hora si deseas recibir tu tabla oficial SMNYL:`;
+    $('schedGreeting').textContent = `¡Listo, ${nombre.split(' ')[0]}! Ya se destapó tu patrimonio de ~${money(state.tenYearCapital)} arriba. Elige día y hora si deseas recibir tu proyección oficial SMNYL:`;
     $('taxBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
     updateWaLink();
 
     const qualified = isQualifiedBySaving();
+    tagClarity('lead_enviado', qualified ? 'calificado' : 'no_calificado');
     if (qualified && typeof gtag !== 'undefined'){
       gtag('set', 'user_data', { phone_number: '+52' + wa });
+      gtag('event', 'generate_lead', { event_category: 'PPR_2Cuentas_Dic2026', value: CONFIG.LEAD_VALUE, currency: 'MXN', transaction_id: currentLeadId });
       gtag('event', 'conversion', { send_to: 'AW-18490645254/' + CONFIG.ADS_CONVERSION_LABEL, value: CONFIG.LEAD_VALUE, currency: 'MXN', transaction_id: currentLeadId });
     }
-    sendLeadToSheet(nombre, wa, 'Landing Emocional 2 Pasos Confirmado');
+    sendLeadToSheet(nombre, wa, 'Landing Profesionistas Blindada Dic2026');
   });
 
   document.querySelectorAll('[data-open-modal]').forEach(b => b.addEventListener('click', ev => {
@@ -850,11 +902,10 @@ document.addEventListener('DOMContentLoaded', () => {
     $('calModal').classList.add('open');
     if (!$('googleCalIframe').src) $('googleCalIframe').src = CONFIG.GOOGLE_CALENDAR_EMBED_URL;
   });
-  document.querySelectorAll('[data-close-modal]').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.modal.open').forEach(m => m.classList.remove('open'));
-    $('youtubePlayer').removeAttribute('src');
-  }));
+  document.querySelectorAll('[data-close-modal]').forEach(b => b.addEventListener('click', closeModals));
+  document.querySelectorAll('.modal').forEach(m => m.addEventListener('click', ev => { if (ev.target === m) closeModals(); }));
 
+  window.addEventListener('online', flushPending);
   window.addEventListener('scroll', () => {
     const r = $('calculadora').getBoundingClientRect();
     $('stickyBar').classList.toggle('off', state.submitted || (r.top < window.innerHeight - 80 && r.bottom > 80) || window.scrollY < 300);
