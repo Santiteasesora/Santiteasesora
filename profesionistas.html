@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#E6F0EC">
 <title>Plan Personal de Retiro (PPR) · Método 2 Cuentas | Santi te asesora · Seguros Monterrey NYL</title>
-<meta name="description" content="Plan Personal de Retiro (PPR) con el Método de 2 Cuentas en Seguros Monterrey NYL. Recupera ISR cada abril (ejemplo real: +$6,408/año con $2,500/mes) sin encerrar todo tu dinero hasta los 65 años.">
+<meta name="description" content="Plan Personal de Retiro (PPR) con el Método de 2 Cuentas en Seguros Monterrey NYL. Recupera ISR cada abril (ejemplo con ingreso anual de $360,000: +$6,408/año con $2,500/mes) sin encerrar todo tu dinero hasta los 65 años.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="Santi te asesora">
@@ -181,7 +181,7 @@ input[type="range"].relax-range::-moz-range-thumb{width:22px;height:22px;border-
 .f-grid{display:grid;gap:7px}
 @media(min-width:520px){.f-grid{grid-template-columns:1fr 1fr}}
 .f-field label{display:block;font-size:11px;font-weight:800;margin-bottom:2px;color:var(--charcoal)}
-.f-field input{width:100%;min-height:43px;padding:7px 10px;border-radius:8px;border:1.5px solid var(--line);font-size:15.5px;font-weight:700;background:#fff;color:var(--charcoal)}
+.f-field input{width:100%;min-height:43px;padding:7px 10px;border-radius:8px;border:1.5px solid var(--line);font-size:16px;font-weight:700;background:#fff;color:var(--charcoal)}
 .f-field input:focus{outline:none;border-color:var(--emerald);box-shadow:0 0 0 3px rgba(20,92,82,.15)}
 .ready-nudge{display:none;margin-top:8px;background:var(--sage-soft);border:1.5px solid var(--emerald);color:var(--emerald);border-radius:8px;padding:6px 10px;font-size:11.5px;font-weight:800;text-align:center}
 .ready-nudge.show{display:block}
@@ -267,7 +267,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
 <body>
 
 <div class="fiscal-ribbon">
-  📅 <strong>Cierre Fiscal 2026:</strong> Últimos días de diciembre para iniciar tu plan y deducir en tu declaración de abril 2027 (tope 5 UMAs: $213,973 MXN).
+  📅 <strong>Cierre fiscal 2026:</strong> para deducir en abril 2027, tu primera aportación debe quedar pagada antes del 31 dic (tope: $213,973).
 </div>
 
 <header class="topbar">
@@ -306,7 +306,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
         <span class="h-kicker">SEGUROS MONTERREY NYL · <a href="#cedulaModal" data-open-modal="cedulaModal">CÉDULA OFICIAL C412676</a></span>
         <h1>Plan Personal de Retiro (PPR): asegura la tranquilidad de tu futuro hoy, <em>sin encerrar tu dinero hasta los 65.</em></h1>
         <p class="hero-sub">
-          Con el <strong>Método de 2 Cuentas</strong> construyes libertad desde los 60 años, quedas protegido si un día no puedes trabajar y recuperas <strong>entre el 21% y el 35% de ISR cada abril</strong> según tu ingreso (ejemplo real: <strong>+$6,408/año con $2,500/mes</strong>).
+          Con el <strong>Método de 2 Cuentas</strong> construyes libertad desde los 60 años, quedas protegido si un día no puedes trabajar y recuperas <strong>entre el 21% y el 35% de ISR cada abril</strong> según tu ingreso (ejemplo con ingreso anual de $360,000: <strong>+$6,408/año con $2,500/mes</strong>).
         </p>
         <div class="hero-pills">
           <span class="h-pill">🛡️ <b>Se paga solo</b> si te incapacitas</span>
@@ -465,7 +465,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
             </div>
             <div class="f-field">
               <label for="formWhatsApp">2. Tu WhatsApp (10 dígitos) *</label>
-              <input type="tel" id="formWhatsApp" class="num" placeholder="55 1234 5678" inputmode="numeric" maxlength="14" required>
+              <input type="tel" id="formWhatsApp" class="num" placeholder="55 1234 5678" inputmode="numeric" autocomplete="tel-national" required>
             </div>
           </div>
           <input type="text" id="website" style="position:absolute;left:-9999px;opacity:0" tabindex="-1" autocomplete="off">
@@ -693,7 +693,8 @@ function focusUnlockForm(){
   setTimeout(() => $('formNombre').focus(), 320);
 }
 
-function isQualifiedBySaving(){ return state.monthlySaving >= CONFIG.QUALIFIED_MIN_SAVING; }
+function minForAge(a){ return a <= 39 ? CONFIG.QUALIFIED_MIN_SAVING : (a <= 46 ? 3000 : 4000); }
+function isQualifiedBySaving(){ return state.monthlySaving >= minForAge(state.exactAge); }
 
 function recalculate(fromUser){
   if (fromUser && !state.simTagged){ state.simTagged = true; tagClarity('interaccion_simulador', 'si'); }
@@ -721,6 +722,7 @@ function recalculate(fromUser){
 
   $('ageDisplay').textContent = age + ' años';
   $('savingDisplay').textContent = money(state.monthlySaving);
+  $('minAgeHint').textContent = age <= 39 ? 'Sugerido: desde $2,500/mes' : 'Mínimo a tu edad: ' + money(minForAge(age)) + '/mes';
   $('ltAnnual').textContent = money(annualSav) + ' MXN';
   $('ltDedVal').textContent = money(effDed) + ' MXN';
   $('ltRef10Val').textContent = '+' + money(state.refund * 10) + ' MXN';
