@@ -169,9 +169,8 @@ input[type="range"].relax-range::-moz-range-thumb{width:22px;height:22px;border-
 .ledger-table{margin-top:12px;border-top:1px solid rgba(255,245,227,.18);display:grid}
 .lt-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid rgba(255,245,227,.14);font-size:12px}
 .lt-row span{color:var(--ivory);opacity:.92}
-.lt-row strong{color:#fff;font-weight:800}
-.lt-row.hi strong{color:var(--gold);font-size:13.5px}
-.unlock-pill-btn{background:rgba(41,44,43,.55);border:1.5px dashed var(--gold);color:var(--gold);border-radius:8px;padding:3px 9px;font-size:11px;font-weight:800}
+.lt-row strong{color:#fff;font-weight:800;text-align:right}
+.lt-row.hi strong{color:var(--gold);font-size:13px}
 
 .unlock-card{background:var(--ivory);color:var(--charcoal);border:2.5px solid var(--gold);border-radius:14px;padding:14px;margin-top:4px;transition:box-shadow .25s}
 .unlock-card.glow{box-shadow:0 0 0 4px rgba(217,164,65,.5)}
@@ -326,7 +325,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
   </div>
 </section>
 
-<!-- CINTA DE 4 MÉTRICAS CLICABLE (CERO DEAD CLICKS) -->
+<!-- CINTA DE 4 MÉTRICAS CLICABLE -->
 <div class="strip-4">
   <div class="strip-4-grid">
     <a href="#calculadora" class="s4-item"><b class="num">$1,500/mes</b><span>Para empezar (22–32 años).</span></a>
@@ -365,16 +364,16 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
     </div>
 
     <div class="guide-bridge">
-      <span>👉 <strong>Siguiente paso:</strong> Elige tu edad y cuánto te gustaría invertir al mes para ver tu beneficio ↓</span>
+      <span>👉 <strong>Siguiente paso:</strong> Elige tu edad y cuánto te gustaría invertir al mes para ver tus cifras al instante ↓</span>
       <button type="button" data-go-calc>Ir a mi calculadora →</button>
     </div>
   </div>
 </section>
 
-<!-- 3. SIMULADOR BALANCEADO (FORMULARIO + SALIDA DIRECTA A WHATSAPP CON SUS DATOS) -->
+<!-- 3. SIMULADOR 100% ABIERTO + SOLICITUD DE PROYECCIÓN OFICIAL SMNYL -->
 <section class="sec" id="calculadora">
   <div class="container">
-    <span class="kicker">PASO 2 DE 2 · SIMULADOR RÁPIDO 2026 (SIN PEDIR TU SUELDO)</span>
+    <span class="kicker">PASO 2 DE 2 · SIMULADOR ABIERTO 2026 (SIN CANDADOS NI DATOS SENSIBLES)</span>
     <h2 class="sec-h2">Elige tu edad y tu <em>inversión mensual</em></h2>
 
     <div class="sim-workbench">
@@ -429,8 +428,8 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
         </div>
 
         <div class="left-next-nudge" id="leftNextNudge">
-          <span>✨ ¿Listo tu monto? Destapa tu patrimonio en UDIs →</span>
-          <span>🔓</span>
+          <span>✨ ¿Te cuadran los números? Pide tu Proyección Oficial SMNYL →</span>
+          <span>📲</span>
         </div>
       </div>
 
@@ -442,26 +441,22 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
             <div class="board-sub" id="boardSubText">Recuperas ~21.4% cada año en abril (Inversión neta real: $1,966/mes) + Retiro exento desde los 60 años (Art. 93).</div>
           </div>
 
+          <!-- PIZARRA 100% ABIERTA EN VIVO (SIN CANDADOS) -->
           <div class="ledger-table num">
             <div class="lt-row"><span>Tu inversión en un año:</span><strong id="ltAnnual">$30,000 MXN</strong></div>
             <div class="lt-row"><span>Deducción anual aplicable (tope 5 UMAs):</span><strong id="ltDedVal">$30,000 MXN</strong></div>
             <div class="lt-row hi"><span>Devoluciones del SAT acumuladas en 10 años:</span><strong id="ltRef10Val">+$64,080 MXN</strong></div>
             <div class="lt-row"><span>Total aportado por ti en 10 años:</span><strong id="ltPaid10">$300,000 MXN</strong></div>
-            <div class="lt-row">
-              <span>Crecimiento estimado en UDIs (10a):</span>
-              <strong id="ltGain10"><button type="button" class="unlock-pill-btn" id="btnUnlock1">🔒 +$•••,••• (Destapar ↓)</button></strong>
-            </div>
-            <div class="lt-row hi">
-              <span>Patrimonio 10a y división Cuenta A / B:</span>
-              <strong id="ltTotal10"><button type="button" class="unlock-pill-btn" id="btnUnlock2">🔒 $•••,••• MXN*</button></strong>
-            </div>
+            <div class="lt-row"><span>Crecimiento estimado en UDIs (10a):</span><strong id="ltGain10">+$164,024 MXN*</strong></div>
+            <div class="lt-row hi"><span>Patrimonio 10a y división Cuenta A / B:</span><strong id="ltTotal10">~$464,024 (A: $1,800/m | B: $700/m)</strong></div>
           </div>
         </div>
 
+        <!-- FORMULARIO ENFOCADO EN VALOR REAL EXCLUSIVO (PROYECCIÓN OFICIAL SMNYL 60 Y 65 AÑOS) -->
         <form id="leadForm" class="unlock-card" novalidate>
-          <span class="uc-step-badge">ÚLTIMO PASO · REVELACIÓN EN PANTALLA</span>
-          <div class="uc-title" id="dynamicFormHook">Ya calculamos tu devolución de <span class="num">+$6,408 MXN</span>. Ahora destapa aquí arriba cuánto suman tus 2 Cuentas:</div>
-          <div class="uc-sub">Se destapa en esta misma pantalla en 1 segundo al poner tu Nombre y WhatsApp:</div>
+          <span class="uc-step-badge">PROYECCIÓN OFICIAL SMNYL · SIN COMPROMISO</span>
+          <div class="uc-title" id="dynamicFormHook">¿Quieres tu Proyección Oficial SMNYL a tus 60 y 65 años con <span class="num">+$6,408 MXN/año</span> del SAT?</div>
+          <div class="uc-sub">Te envío a tu WhatsApp tu tabla oficial en UDIs/Dólares y tu Suma Asegurada por Invalidez según tu edad:</div>
 
           <div class="f-grid">
             <div class="f-field">
@@ -474,21 +469,21 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
             </div>
           </div>
           <input type="text" id="website" style="position:absolute;left:-9999px;opacity:0" tabindex="-1" autocomplete="off">
-          <div class="ready-nudge" id="readyTenDigitsNudge">✓ ¡10 dígitos listos! Toca el botón dorado para ver tus montos arriba ↓</div>
+          <div class="ready-nudge" id="readyTenDigitsNudge">✓ ¡10 dígitos listos! Toca el botón dorado para recibir tu proyección oficial ↓</div>
           <div class="err-box" id="formError"></div>
-          <button type="submit" class="cta-unlock" id="mainUnlockBtn">🔓 Destapar mis montos aquí en pantalla (en 1 seg) →</button>
+          <button type="submit" class="cta-unlock" id="mainUnlockBtn">📲 Enviarme mi Proyección Oficial SMNYL por WhatsApp →</button>
 
           <div class="wa-alt-wrap">
-            <a href="#" id="simDirectWaBtn" target="_blank" rel="noopener" class="btn-wa-alt">💬 ¿Prefieres no llenar formulario? Mándame WhatsApp con estos datos →</a>
+            <a href="#" id="simDirectWaBtn" target="_blank" rel="noopener" class="btn-wa-alt">💬 ¿Prefieres iniciar el chat tú mismo? Escríbeme por WhatsApp →</a>
           </div>
 
           <div class="anti-spam-shield">
-            🛡️ <strong>Promesa: Cero llamadas telefónicas.</strong> Tus cifras se abren aquí arriba al instante (<a href="#cedulaModal" data-open-modal="cedulaModal">Cédula CNSF C412676</a> · <a href="#privacyModal" data-open-modal="privacyModal">Aviso de Privacidad</a>).
+            🛡️ <strong>Promesa: Cero llamadas telefónicas.</strong> Solo te mando tu tabla oficial por mensaje (<a href="#cedulaModal" data-open-modal="cedulaModal">Cédula CNSF C412676</a> · <a href="#privacyModal" data-open-modal="privacyModal">Aviso de Privacidad</a>).
           </div>
         </form>
 
         <div class="sched-box" id="schedPanelBox">
-          <div style="font-size:12.5px;font-weight:800;color:var(--emerald)" id="schedGreeting">¡Listo! Ya se destapó tu resultado arriba. Elige día y hora si quieres recibir tu proyección oficial SMNYL:</div>
+          <div style="font-size:12.5px;font-weight:800;color:var(--emerald)" id="schedGreeting">¡Listo! Recibí tu solicitud. Elige día y hora si deseas revisar tu proyección oficial SMNYL en 15 min por Meet:</div>
           <div class="day-grid" id="dayPillsContainer"></div>
           <div class="slot-grid" id="slotButtons">
             <button type="button" class="slot-b active" data-slot="Mañana (09:00 a 12:00)">☀️ 09:00 – 12:00</button>
@@ -500,7 +495,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
             <strong>Sesión opcional de 15 min por Meet (sin compromiso):</strong>
             <span>Min 0–5: Tu esquema ideal (Art. 151 o 93) · Min 5–12: Cuenta A y B · Min 12–15: Dudas.</span>
           </div>
-          <a href="#" id="waDirectBtn" target="_blank" rel="noopener" class="btn-wa-go">💬 Enviarme mi proyección oficial SMNYL a mi WhatsApp →</a>
+          <a href="#" id="waDirectBtn" target="_blank" rel="noopener" class="btn-wa-go">💬 Abrir mi WhatsApp con Santi ahora →</a>
           <button type="button" id="calDirectBtn" class="btn-cal-go">📅 O elegir hora exacta en Google Calendar →</button>
         </div>
       </div>
@@ -538,8 +533,8 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
     </div>
 
     <div class="guide-bridge">
-      <span>🔓 <strong>¿Quieres ver cuánto acumularías en tu Cuenta A y Cuenta B?</strong> Destápalo en 1 segundo ↓</span>
-      <button type="button" data-go-unlock>Destapar mi cálculo en pantalla →</button>
+      <span>📲 <strong>¿Quieres tu proyección oficial a los 60 y 65 años en Seguros Monterrey?</strong> Solicítala sin compromiso ↓</span>
+      <button type="button" data-go-unlock>Pedir mi Proyección Oficial →</button>
     </div>
   </div>
 </section>
@@ -589,12 +584,12 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
     <div class="faq-list" id="preguntas">
       <details class="faq-item" open><summary>¿Qué opciones tengo a partir de $2,500 al mes?</summary><div class="faq-ans">Con $2,500/mes o más podemos estructurar tanto tu Plan Personal de Retiro deducible (Imagina Ser Art. 151) como planes dotales y patrimoniales libres de impuestos (Objetivo Vida Art. 93) en UDIs o Dólares.</div></details>
       <details class="faq-item"><summary>¿Me sirve si estoy en Sueldos, Honorarios o RESICO?</summary><div class="faq-ans">Sí. En Sueldos y Honorarios aprovechamos la devolución de abril (Art. 151) más la Cuenta B (Art. 93). En RESICO la devolución anual del Art. 151 es $0, por lo que usamos al 100% el Art. 93 para crecer en UDIs/Dólares con retiro exento de ISR a los 60 años.</div></details>
-      <details class="faq-item"><summary>¿Qué pasa si dejo mi WhatsApp para destapar mis números?</summary><div class="faq-ans">Tus montos se abren inmediatamente en esta pantalla. No hacemos llamadas de telemarketing; únicamente queda disponible tu resumen por escrito en WhatsApp.</div></details>
+      <details class="faq-item"><summary>¿Qué pasa si solicito mi Proyección Oficial por WhatsApp?</summary><div class="faq-ans">Recibes tu tabla oficial personalizada de Seguros Monterrey por mensaje escrito. No hacemos llamadas de telemarketing; tú decides si deseas agendar una revisión de 15 minutos por Meet.</div></details>
     </div>
 
     <div class="guide-bridge" style="max-width:820px;margin:20px auto 0">
-      <span>🔓 <strong>Terminaste de leer:</strong> Destapa ahora tus cifras personalizadas en el simulador ↑</span>
-      <button type="button" data-go-unlock>Destapar mis números ahora →</button>
+      <span>📲 <strong>¿Listo para ver tus cifras oficiales a los 60 y 65 años?</strong> Recibe tu tabla personalizada arriba ↑</span>
+      <button type="button" data-go-unlock>Pedir mi Proyección Oficial →</button>
     </div>
   </div>
 </section>
@@ -614,14 +609,14 @@ footer a{color:var(--gold);font-weight:700;text-decoration:underline}
 <div class="sticky-bar off" id="stickyBar">
   <div class="sticky-in">
     <div><small>Devolución SAT estimada:</small><b id="stickyBig" class="num">+$6,408 MXN*</b></div>
-    <button type="button" id="stickyBtn">🔓 Destapar en pantalla →</button>
+    <button type="button" id="stickyBtn">📲 Pedir Proyección Oficial →</button>
   </div>
 </div>
 
 <!-- MODALES (CON AVISO DE PRIVACIDAD COMPLETO Y SIN COMPRESIÓN) -->
 <div class="modal" id="videoModal"><div class="mbox v"><div class="vbox"><button type="button" data-close-modal style="position:absolute;top:10px;right:10px;z-index:2;background:#292C2B;color:#fff;border:1px solid #D9A441;border-radius:50%;width:36px;height:36px">×</button><iframe id="youtubePlayer" allow="autoplay; encrypted-media" allowfullscreen></iframe></div></div></div>
 <div class="modal" id="cedulaModal"><div class="mbox"><div class="d-head"><span>Cédula Oficial CNSF: C412676</span><button type="button" data-close-modal>×</button></div><div class="d-body"><p><strong>Lic. Enrique Martín Santiago González</strong> · Agente autorizado ante la CNSF (Cédula <strong>C412676</strong>).</p><p><a href="https://www.santiteasesora.com/cedula-cnsf-c412676.pdf" target="_blank" rel="noopener">📄 1. Ver documento oficial de Cédula CNSF (PDF) ↗</a></p><p><a href="https://www.cnsf.gob.mx/" target="_blank" rel="noopener">🏛️ 2. Verificar en el portal oficial de la CNSF ↗</a></p></div></div></div>
-<div class="modal" id="privacyModal"><div class="mbox"><div class="d-head"><span>Aviso de Privacidad Simplificado</span><button type="button" data-close-modal>×</button></div><div class="d-body"><p><strong>Responsable del tratamiento de datos:</strong> Lic. Enrique Martín Santiago González ("Santi te asesora"), Agente de Seguros autorizado por la Comisión Nacional de Seguros y Fianzas con Cédula Oficial <strong>C412676</strong>, con domicilio profesional en Paseo de la Reforma, CDMX (en alianza con MASS Asociados y Seguros Monterrey New York Life, S.A. de C.V.).</p><p><strong>Finalidad del uso de tus datos:</strong> Tu nombre y número de WhatsApp se utilizan exclusivamente para revelarte en pantalla tu cálculo estimado de deducción fiscal y ahorro patrimonial, y compartirte por mensaje tu proyección personalizada sin llamadas invasivas ni transferencia a terceros no autorizados.</p><p><strong>Derechos ARCO:</strong> Puedes solicitar el acceso, rectificación, cancelación u oposición de tus datos en cualquier momento enviando un mensaje directo al WhatsApp oficial +52 55 7120 8740.</p></div></div></div>
+<div class="modal" id="privacyModal"><div class="mbox"><div class="d-head"><span>Aviso de Privacidad Simplificado</span><button type="button" data-close-modal>×</button></div><div class="d-body"><p><strong>Responsable del tratamiento de datos:</strong> Lic. Enrique Martín Santiago González ("Santi te asesora"), Agente de Seguros autorizado por la Comisión Nacional de Seguros y Fianzas con Cédula Oficial <strong>C412676</strong>, con domicilio profesional en Paseo de la Reforma, CDMX (en alianza con MASS Asociados y Seguros Monterrey New York Life, S.A. de C.V.).</p><p><strong>Finalidad del uso de tus datos:</strong> Tu nombre y número de WhatsApp se utilizan exclusivamente para elaborar y compartirte por mensaje tu proyección oficial personalizada de deducción fiscal y ahorro patrimonial sin llamadas invasivas ni transferencia a terceros no autorizados.</p><p><strong>Derechos ARCO:</strong> Puedes solicitar el acceso, rectificación, cancelación u oposición de tus datos en cualquier momento enviando un mensaje directo al WhatsApp oficial +52 55 7120 8740.</p></div></div></div>
 <div class="modal" id="calModal"><div class="mbox cal"><div class="d-head"><span>📅 Agenda con Santiago</span><button type="button" data-close-modal>×</button></div><iframe id="googleCalIframe" style="width:100%;flex:1;border:0"></iframe></div></div>
 
 <script>
@@ -649,7 +644,7 @@ const lsGet = k => { try { return JSON.parse(localStorage.getItem(k)); } catch(e
 const lsSet = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} };
 
 const state = {
-  submitted: false, draftSaved: false, simTagged: false,
+  submitted: false, simTagged: false,
   exactAge: 32, ageRange: '25-32', isSmoker: false,
   monthlySaving: 2500, refund: 6408,
   pocket1Monthly: 1800, pocket2Monthly: 700, tenYearCapital: 464024, tenYearGain: 164024,
@@ -694,7 +689,6 @@ function paintSlider(s){
 }
 
 function focusUnlockForm(){
-  tagClarity('clic_candado', 'si');
   const f = $('leadForm');
   if (!f || state.submitted){ $('calculadora').scrollIntoView({ behavior: 'smooth' }); return; }
   f.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -737,6 +731,8 @@ function recalculate(fromUser){
   $('ltDedVal').textContent = money(effDed) + ' MXN';
   $('ltRef10Val').textContent = '+' + money(state.refund * 10) + ' MXN';
   $('ltPaid10').textContent = money(annualSav * 10) + ' MXN';
+  $('ltGain10').textContent = '+' + money(state.tenYearGain) + ' MXN*';
+  $('ltTotal10').textContent = `~${money(state.tenYearCapital)} (A: ${money(state.pocket1Monthly)}/m | B: ${money(state.pocket2Monthly)}/m)`;
 
   const yrsTo60 = Math.max(5, 60 - age);
   $('emoYrs60').textContent = `en ${yrsTo60} años`;
@@ -748,22 +744,12 @@ function recalculate(fromUser){
   $('boardBigVal').textContent = '+' + money(state.refund) + ' MXN';
   $('boardSubText').textContent = `Recuperas ~${pctRec}% cada año en abril (Inversión neta real: ${money(netMo)}/mes) + Retiro exento desde los 60 años (Art. 93).`;
   $('stickyBig').textContent = '+' + money(state.refund) + ' MXN*';
-  $('dynamicFormHook').innerHTML = `Ya calculamos tu devolución de <span class="num">+${money(state.refund)} MXN</span>. Ahora destapa aquí arriba cuánto suman tus 2 Cuentas:`;
-
-  if (!state.submitted){
-    $('ltGain10').innerHTML = '<button type="button" class="unlock-pill-btn" id="btnUnlock1">🔒 +$•••,••• (Destapar ↓)</button>';
-    $('ltTotal10').innerHTML = '<button type="button" class="unlock-pill-btn" id="btnUnlock2">🔒 $•••,••• MXN*</button>';
-    $('btnUnlock1').onclick = focusUnlockForm;
-    $('btnUnlock2').onclick = focusUnlockForm;
-  } else {
-    $('ltGain10').textContent = '+' + money(state.tenYearGain) + ' MXN*';
-    $('ltTotal10').textContent = `~${money(state.tenYearCapital)} (A: ${money(state.pocket1Monthly)}/m | B: ${money(state.pocket2Monthly)}/m)`;
-  }
+  $('dynamicFormHook').innerHTML = `¿Quieres tu Proyección Oficial SMNYL a tus 60 y 65 años con <span class="num">+${money(state.refund)} MXN/año</span> del SAT?`;
 
   $('tblDecoyRef').textContent = '+' + money(state.refund) + '/año';
   $('tblWinRef').textContent = '+' + money(state.refund) + ' MXN/año';
 
-  const simWaMsg = `Hola, Santi, vengo de tu simulador en Google y prefiero escribirte directo:\n• *Edad:* ${state.exactAge} años (${state.isSmoker?'Sí fumo':'No fumo'})\n• *Inversión mensual:* ${money(state.monthlySaving)}/mes\n• *Devolución SAT est.:* +${money(state.refund)}/año\n\n¿Me ayudas con mi proyección oficial de las 2 Cuentas?`;
+  const simWaMsg = `Hola, Santi, vengo de tu simulador en Google y quiero mi Proyección Oficial SMNYL:\n• *Edad:* ${state.exactAge} años (${state.isSmoker?'Sí fumo':'No fumo'})\n• *Inversión mensual:* ${money(state.monthlySaving)}/mes\n• *Devolución SAT est.:* +${money(state.refund)}/año\n\n¿Me compartes el escenario a mis 60 y 65 años?`;
   if ($('simDirectWaBtn')) $('simDirectWaBtn').href = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(simWaMsg)}`;
 }
 
@@ -784,10 +770,10 @@ async function sendLeadToSheet(nombre, wa, origenTag){
   const clickId = state.click.gclid || state.click.wbraid || state.click.gbraid;
   const payload = Object.assign({
     fecha: new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' }),
-    nombre: nombre || 'Usuario con 10 digitos', whatsapp: wa,
+    nombre: nombre, whatsapp: wa,
     edad: `${state.exactAge} años (${state.ageRange} | ${state.isSmoker?'Fuma':'No fuma'})`,
     regimen: 'Por definir en Meet (Art. 151 / Art. 93)', origen: origenTag,
-    calculo_estimado: `${qualified?'[CALIFICADO >=2500]':'[NO CALIFICADO <2500]'} Inversión: ${money(state.monthlySaving)}/m | Devolución: ${money(state.refund)}/año | Fondo 10a: ${money(state.tenYearCapital)}${clickId?' | GCLID: '+clickId:''}`,
+    calculo_estimado: `${qualified?'[CALIFICADO]':'[NO CALIFICADO]'} Edad: ${state.exactAge}a | Inversión: ${money(state.monthlySaving)}/m | Devolución: ${money(state.refund)}/año | Fondo 10a: ${money(state.tenYearCapital)}${clickId?' | GCLID: '+clickId:''}`,
     id_lead: currentLeadId, calificado: qualified ? 'SI' : 'NO'
   }, state.utm, state.click);
 
@@ -810,7 +796,7 @@ function trackDirectWaClick(sourceTag){
     whatsapp: 'Inicia chat directo en WA',
     edad: `${state.exactAge} años (${state.ageRange} | ${state.isSmoker?'Fuma':'No fuma'})`,
     regimen: 'WhatsApp Directo', origen: 'Boton Directo WA ' + sourceTag,
-    calculo_estimado: `Inversión en barra: ${money(state.monthlySaving)}/m | Devolución: ${money(state.refund)}/año${clickId?' | GCLID: '+clickId:''}`,
+    calculo_estimado: `Edad: ${state.exactAge}a | Inversión en barra: ${money(state.monthlySaving)}/m | Devolución: ${money(state.refund)}/año${clickId?' | GCLID: '+clickId:''}`,
     id_lead: 'WA-' + Date.now().toString(36).toUpperCase(),
     calificado: isQualifiedBySaving() ? 'SI' : 'NO'
   }, state.utm, state.click));
@@ -844,7 +830,7 @@ function buildDayPills(){
 }
 
 function updateWaLink(){
-  const msg = `Hola, Santi, soy *${state.leadName}* (Folio *#${currentLeadId || 'SANTI'}*).\n\nAcabo de destapar mi cálculo en tu página:\n• *Edad:* ${state.exactAge} años (${state.isSmoker?'Fuma':'No fuma'})\n• *Inversión planeada:* ${money(state.monthlySaving)}/mes\n• *Devolución SAT est:* +${money(state.refund)}/año\n• *Patrimonio 10a:* ~${money(state.tenYearCapital)} MXN\n• *Día y hora:* ${state.selectedDay} · ${state.selectedSlot}\n\n¿Me compartes mi proyección oficial SMNYL?`;
+  const msg = `Hola, Santi, soy *${state.leadName}* (Folio *#${currentLeadId || 'SANTI'}*).\n\nAcabo de solicitar mi Proyección Oficial SMNYL en tu página:\n• *Edad:* ${state.exactAge} años (${state.isSmoker?'Fuma':'No fuma'})\n• *Inversión planeada:* ${money(state.monthlySaving)}/mes\n• *Devolución SAT est:* +${money(state.refund)}/año\n• *Patrimonio 10a:* ~${money(state.tenYearCapital)} MXN\n• *Día y hora:* ${state.selectedDay} · ${state.selectedSlot}\n\n¿Me compartes mi proyección oficial a mis 60 y 65 años?`;
   $('waDirectBtn').href = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
 }
 
@@ -895,20 +881,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const d = waIn.value.replace(/\D/g, '').replace(/^(?:521|52)(?=\d{10}$)/, '').slice(0, 10);
     waIn.value = d.length <= 2 ? d : (d.length <= 6 ? d.slice(0,2)+' '+d.slice(2) : d.slice(0,2)+' '+d.slice(2,6)+' '+d.slice(6,10));
     $('readyTenDigitsNudge').classList.toggle('show', d.length === 10);
-    if (d.length === 10){
-      $('formError').style.display = 'none';
-      if (!state.draftSaved && $('formNombre').value.trim().length >= 2){
-        state.draftSaved = true;
-        sendLeadToSheet($('formNombre').value.trim(), d, 'AutoRespaldo 10 Digitos Dic2026');
-      }
-    }
+    if (d.length === 10) $('formError').style.display = 'none';
   });
 
   $('leadForm').addEventListener('submit', ev => {
     ev.preventDefault();
     const nombre = $('formNombre').value.trim();
     const wa = waIn.value.replace(/\D/g, '').slice(0, 10);
-    if (nombre.length < 2){ $('formError').textContent = 'Escribe tu nombre para destapar tu resultado.'; $('formError').style.display = 'block'; return; }
+    if (nombre.length < 2){ $('formError').textContent = 'Escribe tu nombre para enviarte tu proyección oficial.'; $('formError').style.display = 'block'; return; }
     if (wa.length !== 10){ $('formError').textContent = 'Ingresa los 10 dígitos de tu WhatsApp.'; $('formError').style.display = 'block'; return; }
     if ($('website').value) return;
 
@@ -920,8 +900,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     $('leadForm').classList.add('hidden');
     $('schedPanelBox').classList.add('show');
-    $('schedGreeting').textContent = `¡Listo, ${nombre.split(' ')[0]}! Ya se destapó tu patrimonio de ~${money(state.tenYearCapital)} arriba. Elige día y hora si deseas recibir tu proyección oficial SMNYL:`;
-    $('taxBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    $('schedGreeting').textContent = `¡Listo, ${nombre.split(' ')[0]}! Recibí tu solicitud para tu proyección oficial SMNYL (${money(state.monthlySaving)}/mes). Elige día y hora si deseas revisarla en 15 min:`;
+    $('schedPanelBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
     updateWaLink();
 
     const qualified = isQualifiedBySaving();
@@ -931,7 +911,7 @@ document.addEventListener('DOMContentLoaded', () => {
       gtag('event', 'generate_lead', { event_category: 'PPR_2Cuentas_Dic2026', value: CONFIG.LEAD_VALUE, currency: 'MXN', transaction_id: currentLeadId });
       gtag('event', 'conversion', { send_to: 'AW-18490645254/' + CONFIG.ADS_CONVERSION_LABEL, value: CONFIG.LEAD_VALUE, currency: 'MXN', transaction_id: currentLeadId });
     }
-    sendLeadToSheet(nombre, wa, 'Landing Profesionistas Blindada Dic2026');
+    sendLeadToSheet(nombre, wa, 'Landing Abierta Confirmada Dic2026');
   });
 
   document.querySelectorAll('[data-open-modal]').forEach(b => b.addEventListener('click', ev => {
